@@ -1,6 +1,6 @@
 name: advanced_root_detection
 description: "Comprehensive Flutter RASP plugin for Android & iOS: detects rooted/jailbroken devices, Frida/Xposed hooking, emulators, debuggers, and app tampering with a hardened NDK-level detection layer."
-version: 0.0.1
+version: 0.0.2
 homepage: https://github.com/deepak0759/advanced_root_detection
 repository: https://github.com/deepak0759/advanced_root_detection
 issue_tracker: https://github.com/deepak0759/advanced_root_detection/issues
