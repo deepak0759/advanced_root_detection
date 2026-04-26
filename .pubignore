@@ -1,0 +1,31 @@
+# Build artifacts
+android/build/
+android/.gradle/
+ios/build/
+example/build/
+example/android/build/
+example/android/.gradle/
+example/ios/build/
+example/ios/Pods/
+example/ios/.symlinks/
+
+# Dart/Flutter tool files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Development docs
+BUILD_PROMPT.md
+PUBLISHING.md
+
+# Coverage
+coverage/
